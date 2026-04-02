@@ -1,0 +1,5 @@
+.app { max-width: 1200px; margin: 0 auto; background: white; font-family: sans-serif; }
+.navbar { display: flex; gap: 20px; padding: 15px 20px; border-bottom: 1px solid #ccc; background: #f9f9f9; }
+.nav-link { cursor: pointer; color: #333; text-decoration: underline; }
+.nav-link.active { font-weight: bold; text-decoration: none; }
+.content { padding: 20px; }
